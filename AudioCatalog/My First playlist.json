@@ -1,0 +1,18 @@
+[
+  {
+    "type": "Podcast",
+    "title": "Podcast 1",
+    "author": "Milen",
+    "genre": "ROCK",
+    "duration": 321,
+    "year": 2000
+  },
+  {
+    "type": "Song",
+    "title": "Song 1",
+    "author": "Mirko",
+    "genre": "POP",
+    "duration": 123,
+    "year": 1999
+  }
+]
